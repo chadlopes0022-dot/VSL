@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição Aberta - Vagas Disponíveis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #1a1a1a;
+        }
+
+        .fb-comment-box {
+            border: 1px solid #e1e4e8;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+            background: #f9f9f9;
+        }
+
+        .vsl-wrapper {
+            width: 100%;
+            max-width: 100%;
+            margin: 0 auto;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            background: #000;
+        }
+
+        /* Contador Realista na cor VERMELHA */
+        .real-live-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: #fef2f2; /* Fundo vermelho bem claro */
+            border: 1px solid #fee2e2; /* Borda vermelha clara */
+            padding: 8px 16px;
+            border-radius: 12px;
+            width: fit-content;
+            margin: 20px auto 10px auto;
+        }
+
+        .live-dot {
+            width: 10px;
+            height: 10px;
+            background: #ef4444; /* Ponto vermelho */
+            border-radius: 50%;
+            position: relative;
+        }
+
+        .live-dot::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: #ef4444;
+            border-radius: 50%;
+            animation: pulse-ring 1.5s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+        }
+
+        @keyframes pulse-ring {
+            0% { transform: scale(0.5); opacity: 0.8; }
+            100% { transform: scale(2.5); opacity: 0; }
+        }
+
+        .live-text {
+            color: #b91c1c; /* Texto vermelho escuro para leitura */
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 0.02em;
+        }
+
+        /* Estilos para a Notificação de Inscrição */
+        #notification-container {
+            height: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+
+        .notification {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            padding: 8px 20px;
+            border-radius: 50px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            animation: slideUp 0.5s ease-out;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .notification img {
+            height: 24px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .notification-text {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #374151;
+        }
+
+        .highlight-name {
+            color: #1a1a1a;
+            font-weight: 800;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="bg-white py-8 border-b border-gray-100">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-black text-xl md:text-3xl font-extrabold uppercase tracking-tight leading-tight">
+                ASSISTA O VÍDEO ATÉ O FINAL PARA ENTENDER COMO FINALIZAR A CANDIDATURA
+            </h1>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 max-w-4xl">
+        
+        <!-- VSL (Video Sales Letter) -->
+        <div class="vsl-wrapper">
+            <vturb-smartplayer id="vid-6a1cc27cdc65631b48cf5fab" style="display: block; margin: 0 auto; width: 100%; ">
+                <script type="text/javascript"> 
+                    var s=document.createElement("script"); 
+                    s.src="https://scripts.converteai.net/3f337ba1-dc14-44a1-bb35-f0d5e9c9f24e/players/6a1cc27cdc65631b48cf5fab/v4/player.js", 
+                    s.async=!0,document.head.appendChild(s); 
+                </script>
+            </vturb-smartplayer>
+        </div>
+
+        <!-- Contador Realista na cor VERMELHA -->
+        <div class="real-live-container">
+            <div class="live-dot"></div>
+            <div class="live-text">
+                AO VIVO: <span id="live-counter">49</span> PESSOAS ASSISTINDO AGORA
+            </div>
+        </div>
+
+        <!-- Notificações de Inscrição (M-Pesa / e-Mola) -->
+        <div id="notification-container">
+            <!-- As notificações aparecerão aqui via JavaScript -->
+        </div>
+
+        <!-- Facebook Comments Section -->
+        <section class="border-t pt-10 mt-10">
+            <h3 class="text-xl font-bold mb-6 flex items-center">
+                Comentários (<span class="text-blue-600 mr-1">127</span>)
+            </h3>
+
+            <!-- Comment 1 -->
+            <div class="fb-comment-box">
+                <div class="flex gap-3">
+                    <div class="w-12 h-12 rounded-full bg-gray-300 flex-shrink-0" style="background-image: url('https://i.postimg.cc/Wb8mtnRG/h01.jpg'); background-size: cover; background-position: center;"></div>
+                    <div>
+                        <p class="font-bold text-blue-800 hover:underline cursor-pointer">António Joaquim</p>
+                        <p class="text-gray-800 mt-1">Khanimambo! Assisti o vídeo até o fim e não me arrependi. Consegui a minha vaga na <strong>Cornelder</strong> aqui na Beira. Muito obrigado pela ajuda!</p>
+                        <div class="flex gap-4 mt-2 text-xs font-bold text-gray-500">
+                            <span class="hover:underline cursor-pointer text-blue-600">Curtir</span>
+                            <span class="hover:underline cursor-pointer">Responder</span>
+                            <span>há 2 minutos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comment 2 -->
+            <div class="fb-comment-box">
+                <div class="flex gap-3">
+                    <div class="w-12 h-12 rounded-full bg-gray-300 flex-shrink-0" style="background-image: url('https://i.postimg.cc/J4Yy9dVY/m01.jpg'); background-size: cover; background-position: center;"></div>
+                    <div>
+                        <p class="font-bold text-blue-800 hover:underline cursor-pointer">Fátima Bibi</p>
+                        <p class="text-gray-800 mt-1">Passei tanto tempo à procura de trabalho... segui os passos e já me chamaram para a <strong>Shoprite</strong> aqui em Maputo. Manas, assistam o vídeo todo!</p>
+                        <div class="flex gap-4 mt-2 text-xs font-bold text-gray-500">
+                            <span class="hover:underline cursor-pointer text-blue-600">Curtir</span>
+                            <span class="hover:underline cursor-pointer">Responder</span>
+                            <span>há 14 minutos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comment 3 -->
+            <div class="fb-comment-box">
+                <div class="flex gap-3">
+                    <div class="w-12 h-12 rounded-full bg-gray-300 flex-shrink-0" style="background-image: url('https://i.postimg.cc/zG3hvYFf/h02.jpg'); background-size: cover; background-position: center;"></div>
+                    <div>
+                        <p class="font-bold text-blue-800 hover:underline cursor-pointer">Elias Manhongo</p>
+                        <p class="text-gray-800 mt-1">Isso é real. Consegui entrar na <strong>CDM</strong>. O segredo é aquele detalhe do perfil no final do vídeo. Recomendo a todos de Moçambique.</p>
+                        <div class="flex gap-4 mt-2 text-xs font-bold text-gray-500">
+                            <span class="hover:underline cursor-pointer text-blue-600">Curtir</span>
+                            <span class="hover:underline cursor-pointer">Responder</span>
+                            <span>há 31 minutos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comment 4 -->
+            <div class="fb-comment-box">
+                <div class="flex gap-3">
+                    <div class="w-12 h-12 rounded-full bg-gray-300 flex-shrink-0" style="background-image: url('https://i.postimg.cc/fLvy58vM/m02.jpg'); background-size: cover; background-position: center;"></div>
+                    <div>
+                        <p class="font-bold text-blue-800 hover:underline cursor-pointer">Augusta Fernanda</p>
+                        <p class="text-gray-800 mt-1">Alguém de Nampula que já conseguiu? Estou a terminar de assistir e quero muito a minha vaga também!</p>
+                        <div class="flex gap-4 mt-2 text-xs font-bold text-gray-500">
+                            <span class="hover:underline cursor-pointer text-blue-600">Curtir</span>
+                            <span class="hover:underline cursor-pointer">Responder</span>
+                            <span>há 52 minutos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-6">
+                <button class="text-blue-600 font-bold hover:underline text-sm">Carregar mais 15 comentários...</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-50 py-10 mt-20 border-t">
+        <div class="container mx-auto px-4 text-center text-gray-400 text-xs">
+            <p>© 2024 Portal de Vagas Moçambique. Todos os direitos reservados.</p>
+            <div class="mt-2 flex justify-center gap-4">
+                <a href="#" class="hover:underline">Termos de Uso</a>
+                <a href="#" class="hover:underline">Privacidade</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Configurações do Contador Ao Vivo
+        let count = 49;
+        const counterElement = document.getElementById('live-counter');
+
+        function updateCounter() {
+            const change = Math.floor(Math.random() * 5) - 2; 
+            count += change;
+            if (count < 45) count = 45;
+            if (count > 62) count = 62;
+            counterElement.innerText = count;
+            setTimeout(updateCounter, Math.random() * 4000 + 3000);
+        }
+
+        // Lógica de Notificações de Inscrição
+        const namesMpesa = ["Sérgio Matsinhe", "Amélia Chongo", "Zito Langa", "Celeste Mabunda", "Inácio Tamele", "Berta Tembe", "Pascoal Nhaca", "Eulália Mondlane", "Artur Macuácua", "Sílvia Cossa", "Nelson Sitoe", "Gracinda Cuamba", "Armando Xerinda", "Delfina Machava", "Rui Chilaule", "Lurdes Moiane", "Filipe Gove", "Isabel Mucavele", "Tomás Vilanculo", "Beatriz Jone", "Mateus Ubisse", "Clara Nhalungo", "Faustino Magaia", "Ângela Bila", "Dário Banze", "Olga Mavila", "Ernesto Chauque", "Teresa Manjate", "Vasco Nhantumbo", "Júlia Gumende", "César Tovela", "Marta Sambo", "Anselmo Chivambo", "Rosa Massinga", "Bernardo Macamo", "Albertina Matusse", "Domingos Chichava", "Sofia Covane", "Jorge Nhassengo", "Elena Manhiça", "Américo Mausse", "Filomena Lhongo", "Gabriel Munguambe", "Cristina Matsombe", "Lucas Muando", "Gilda Guambe", "Edmundo Nhabombe", "Esperança Simbine", "Jacinto Tivane", "Idalina Xerinda", "Paulo Matsolo", "Florinda Mulungo", "Simão Mahumane", "Irene Macuvele", "Benedito Ngovene", "Luísa Mandlate", "Francisco Chissano", "Cecília Maheche", "Hélder Mabote", "Ofélia Machango"];
+        
+        const namesEmola = ["Abdul Gani", "Mariamo Ibraimo", "Momade Ali", "Fátima Cassamo", "Issufo Amade", "Amina Juma", "Sulemane Baquir", "Zuraida Adam", "Osman Ismael", "Rukia Mussa", "Farid Omar", "Samira Bacar", "Yussuf Daudo", "Naima Assane", "Ricardo Nguila", "Sandra Mucas", "Salimo Abudo", "Atija Idelson", "Bacar Selemane", "Saide Machude", "Mustafa Remane", "Ancha Namur", "Jafar Suale", "Halima Selemane", "Abudo Mitilene", "Fatuca Jantar", "Osório Macore", "Leila Pinho", "Adamo Mulima", "Zenaida Atumane", "Xavier Miqueias", "Valigy Tauabo", "Latifa Gulamo", "Ussene Amisse", "Titos Malau", "Rabia Namu", "Muanacha Selemane", "Ireneo Gule", "Dércio Siquice", "Cássimo Ibraimo", "Nélsia Tamele", "Arsénio Muianga", "Dalila Chissano", "Hassan Aly", "Aida Maposse", "Mauro Mulungo", "Dalton Chirindza", "Gércia Macuácua", "Suleia Mondlane", "Jamal Assane", "Yara Sambo", "Faizal Ismael", "Nádia Matusse", "Énio Cuamba", "Sónia Gumende", "Tarik Aly", "Maira Mucavele", "Khalid Momade", "Nuna Ibraimo", "Shelton Nhantumbo"];
+
+        const imgMpesa = "https://i.postimg.cc/d1PmbdZk/MPESA.png";
+        const imgEmola = "https://i.postimg.cc/Hss41TnZ/EMOLA.png";
+        
+        const container = document.getElementById('notification-container');
+
+        function showNotification() {
+            container.innerHTML = '';
+            const type = Math.floor(Math.random() * 2);
+            const name = type === 0 
+                ? namesMpesa[Math.floor(Math.random() * namesMpesa.length)]
+                : namesEmola[Math.floor(Math.random() * namesEmola.length)];
+            const img = type === 0 ? imgMpesa : imgEmola;
+            const platform = type === 0 ? "M-Pesa" : "e-Mola";
+
+            const html = `
+                <div class="notification">
+                    <img src="${img}" alt="${platform}">
+                    <span class="notification-text">
+                        <span class="highlight-name">${name}</span> se inscreveu agora
+                    </span>
+                </div>
+            `;
+            
+            container.innerHTML = html;
+            setTimeout(showNotification, Math.random() * 6000 + 4000);
+            
+            setTimeout(() => {
+                const notif = container.querySelector('.notification');
+                if (notif) {
+                    notif.style.opacity = '0';
+                    notif.style.transition = 'opacity 0.5s ease';
+                }
+            }, 3500);
+        }
+
+        window.onload = function() {
+            updateCounter();
+            setTimeout(showNotification, 2000);
+        }
+    </script>
+</body>
+</html>
